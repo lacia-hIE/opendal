@@ -43,6 +43,7 @@ default = [
   "services-s3",
   "services-webdav",
   "services-webhdfs",
+  "services-github",
 ]
 
 # NOTE: this is the feature we used to build pypi wheels.
@@ -109,6 +110,7 @@ services-oss = ["opendal/services-oss"]
 services-s3 = ["opendal/services-s3"]
 services-webdav = ["opendal/services-webdav"]
 services-webhdfs = ["opendal/services-webhdfs"]
+services-github = ["opendal/services-github"]
 
 # Optional services provided by opendal.
 services-alluxio = ["opendal/services-alluxio"]
